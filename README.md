@@ -261,7 +261,7 @@ A:
 如有问题或建议，请通过以下方式联系：
 
 - 提交Issue: [GitHub Issues]()
-- 邮箱: dev@example.com
+- 邮箱: choyeon@foxmail.com
 
 ---
 
