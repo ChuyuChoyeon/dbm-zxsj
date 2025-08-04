@@ -1,0 +1,177 @@
+{
+  "测试用例": {
+    "dungeon": "测试用例",
+    "difficulty": "普通",
+    "rules": []
+  },
+  "邪宗天罚": {
+    "dungeon": "邪宗天罚",
+    "difficulty": "普通",
+    "rules": [
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "戻影奇袭",
+        "tts_text": "戻影奇袭注意",
+        "flash": true,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_shout",
+        "watch_text": "敖焚 咒狱炼魂，囚！",
+        "tts_text": "咒狱炼魂，囚！",
+        "flash": true,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_shout",
+        "watch_text": "敖烈 何人擅闯禁地?",
+        "tts_text": "boss开场",
+        "flash": true,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "焚血撼地",
+        "tts_text": "注意焚血撼地",
+        "flash": true,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "血祀断生",
+        "tts_text": "全屏AOE 躲进安全区",
+        "flash": true,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "罪焰轮转",
+        "tts_text": "罪焰轮转",
+        "flash": true,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "冥炎阴风",
+        "tts_text": "远离排风别排圈里",
+        "flash": false,
+        "cooldown": 5,
+        "hp_threshold": 20
+      }
+    ]
+  },
+  "云沙锁黄昏": {
+    "dungeon": "云沙锁黄昏",
+    "difficulty": "普通",
+    "rules": []
+  },
+  "潜渊古龙陵_困难": {
+    "dungeon": "潜渊古龙陵",
+    "difficulty": "困难",
+    "rules": [
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "明光泪纵横",
+        "tts_text": "远离排十字",
+        "flash": true,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "烬海遇行云",
+        "tts_text": "准备格挡",
+        "flash": true,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "螭绶吐玑",
+        "tts_text": "准备接球",
+        "flash": true,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "坠玉碎寒骑",
+        "tts_text": "小心击退",
+        "flash": false,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "残鉴昭心痕",
+        "tts_text": "T开减伤炸镜子",
+        "flash": true,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "燃魂焚怨世",
+        "tts_text": "注意内圈安全",
+        "flash": true,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "盘龙吟",
+        "tts_text": "盘龙吟 注意长条或扇形",
+        "flash": true,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "陨星恨高天",
+        "tts_text": "冲撞格挡不要甩",
+        "flash": false,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "瞑瞳悬苍生",
+        "tts_text": "击飞血量转化 注意落地躲技能和团血",
+        "flash": false,
+        "cooldown": 5,
+        "hp_threshold": 20
+      },
+      {
+        "boss_name": "",
+        "monitor_area": "skill_cast",
+        "watch_text": "血浪叠千仇",
+        "tts_text": "吸人注意霸体",
+        "flash": true,
+        "cooldown": 5,
+        "hp_threshold": 20
+      }
+    ]
+  }
+}

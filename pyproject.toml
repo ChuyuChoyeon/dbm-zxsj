@@ -1,0 +1,25 @@
+[project]
+name = "dbm-zxsj"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "aiofiles>=24.1.0",
+    "black>=25.1.0",
+    "edge-tts>=7.0.2",
+    "flake8>=7.3.0",
+    "gputil>=1.4.0",
+    "isort>=6.0.1",
+    "nuitka>=2.7.12",
+    "onnxruntime-gpu>=1.22.0",
+    "opencv-contrib-python>=4.10.0.84",
+    "opencv-python>=4.11.0.86",
+    "paddleocr>=3.1.0",
+    "psutil>=7.0.0",
+    "pygame>=2.6.1",
+    "pyside6>=6.9.1",
+    "pyside6-fluent-widgets>=1.8.4",
+    "rapidocr-onnxruntime>=1.4.4",
+    "setuptools>=80.9.0",
+]
